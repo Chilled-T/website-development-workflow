@@ -1,2 +1,1 @@
-# website-development-workflow
-A smart, interactive website development workflow diagram built with React — covering 12 phases from repo setup to post-launch monitoring.
+Visual reference tool for developers outlining every phase of a production-grade web development pipeline, from Git setup to deployment and monitoring.
